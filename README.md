@@ -1,6 +1,6 @@
 # When does conservation intervention become too late?
 
-**DESE71019 – Modelling and Simulation | Red squirrel conservation**
+**Red squirrel conservation**
 
 This project explores how grey squirrel culling intensity and timing, pine marten predation capacity and lingering squirrelpox exposure interact to determine red squirrel persistence. Mathematical models are developed in Wolfram Mathematica.
 
@@ -8,9 +8,9 @@ This project explores how grey squirrel culling intensity and timing, pine marte
 
 | Notebook | Sections | Contents |
 |---|---|---|
-| 01 – Model Foundations and Numerical Methods | 0–2 | Logistic growth, competition and numerical methods. |
-| 02 – Ecological Model Development | 3–4 | Squirrelpox exposure, pine marten predation, stability and bifurcations. |
-| 03 – Conservation Interventions and Robustness | 5–8 | Intervention timing, sensitivity analysis, long-term dynamics and conclusions. |
+| 01 Model Foundations and Numerical Methods | 0–2 | Logistic growth, competition and numerical methods. |
+| 02 Ecological Model Development | 3–4 | Squirrelpox exposure, pine marten predation, stability and bifurcations. |
+| 03 Conservation Interventions | 5–8 | Intervention timing, sensitivity analysis, long-term dynamics and conclusions. |
 
 ## Running the notebooks
 
